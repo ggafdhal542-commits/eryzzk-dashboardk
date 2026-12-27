@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#f0efe8">
+<title>ERYZZK Dashboard</title><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div id="authView" class="auth-wrap hidden">
+  <div class="auth-card">
+    <div class="auth-logo">E</div><div class="eyebrow">ALL IN ONE PLATFORM</div><h1>ERYZZK <span>DASHBOARD</span></h1>
+    <p class="muted">Masuk untuk membuka kumpulan tools ERYZZK.</p>
+    <div class="auth-tabs"><button class="auth-tab active" data-auth="login">MASUK</button><button class="auth-tab" data-auth="register">DAFTAR</button></div>
+    <form id="loginForm" class="auth-form">
+      <label>USERNAME<input name="username" autocomplete="username" placeholder="Masukkan username" required minlength="3"></label>
+      <label>PASSWORD<input name="password" type="password" autocomplete="current-password" placeholder="Masukkan password" required></label>
+      <button class="btn yellow full" type="submit">MASUK SEKARANG →</button>
+    </form>
+    <form id="registerForm" class="auth-form hidden">
+      <label>NAMA TAMPILAN<input name="displayName" placeholder="Nama kamu" maxlength="24" required></label>
+      <label>USERNAME<input name="username" autocomplete="username" placeholder="contoh: eryk_12" required minlength="3" maxlength="20" pattern="[A-Za-z0-9_]+"></label>
+      <label>PASSWORD<input name="password" type="password" autocomplete="new-password" placeholder="Minimal 8 karakter" required minlength="8"></label>
+      <button class="btn yellow full" type="submit">BUAT AKUN →</button>
+    </form>
+    <div id="authMessage" class="notice" role="status"></div><p class="tiny center">Developer resmi: ERYZZK · Member dapat mendaftar sendiri.</p>
+  </div>
+</div>
+<div id="appView" class="hidden">
+<header class="topbar">
+  <div class="brand"><div class="brand-mark">E</div><div><b>ERYZZK Dashboard</b><small>Premium for You</small></div><span class="online"><i></i> ONLINE</span></div>
+  <button id="profileButton" class="profile-chip"><span class="avatar" id="avatarLetter">E</span><span class="profile-text"><b id="profileName">eryk</b><small id="roleBadge">MEMBER</small></span><span class="dots">•••</span></button>
+</header>
+<main class="container">
+  <div class="category-row" id="categoryRow">
+    <button class="category active" data-category="Semua">Semua</button><button class="category" data-category="Downloader">Downloader</button><button class="category" data-category="Editor">Editor</button><button class="category" data-category="Akun">Akun</button><button class="category" data-category="Lainnya">Lainnya</button>
+  </div>
+  <div class="section-head"><div><span class="eyebrow">PUSAT TOOLS</span><h2 id="sectionTitle">Semua Tools</h2></div><span id="toolsCount" class="count">25</span></div>
+  <div class="all-label">SEMUA MENU</div>
+  <button class="featured" data-open="Template AM"><span class="feature-icon">◉</span><span><small>🔥 TREND</small><b>Template AM</b></span><span class="feature-arrow">↗</span></button>
+  <section id="toolGrid" class="tool-grid" aria-label="Daftar tools"></section>
+  <section id="contentPanel" class="panel hidden"></section>
+</main>
+<nav class="bottom-nav" aria-label="Navigasi utama">
+  <button class="nav-item active" data-page="Beranda"><span>⌂</span><small>Beranda</small></button>
+  <button class="nav-item" data-page="AM premium"><span>◉</span><small>AM premium</small></button>
+  <button class="nav-item" data-page="Chat"><span>☏</span><small>Chat</small></button>
+  <button class="nav-item" data-page="Musik"><span>♫</span><small>Musik</small></button>
+  <button class="nav-item" data-page="Paket"><span>▣</span><small>Paket</small></button>
+  <button class="nav-item" data-page="iikky motion"><span>▹</span><small>iikky motion</small></button>
+</nav>
+</div>
+<div id="modalBackdrop" class="modal-backdrop hidden"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button id="modalClose" class="modal-close" aria-label="Tutup">×</button><div class="eyebrow">ERYZZK TOOLS</div><h2 id="modalTitle">Tool</h2><div id="modalBody"></div></div></div>
+<div id="toast" class="toast" role="status"></div>
+<script src="/app.js" defer></script>
+</body></html>

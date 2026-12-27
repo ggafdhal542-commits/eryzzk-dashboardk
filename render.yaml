@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: eryzzk-dashboard
+    runtime: node
+    plan: starter
+    buildCommand: "npm install"
+    startCommand: "node server.js"
+    disk:
+      name: eryzzk-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: DATA_DIR
+        value: /var/data
+      - key: DEV_USERNAME
+        value: ERYZZK
+      - key: DEV_PASSWORD
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true

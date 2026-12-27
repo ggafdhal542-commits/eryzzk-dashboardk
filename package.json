@@ -1,0 +1,9 @@
+{
+  "name": "eryzzk-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ERYZZK Dashboard - all-in-one tools with Developer and Member roles",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "engines": {"node": ">=20"}
+}

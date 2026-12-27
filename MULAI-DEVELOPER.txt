@@ -1,0 +1,12 @@
+PAKET DEVELOPER ERYZZK
+
+Ini paket utama untuk dipasang satu kali sebagai server pusat. Paket ini mencakup frontend Member dan Developer, backend autentikasi, serta database awal.
+
+1. Jangan bagikan file .env atau password Developer.
+2. Deploy paket ini sebagai satu aplikasi Node.js di Render menggunakan render.yaml.
+3. Atur DEV_PASSWORD (minimal 12 karakter) di Environment Variables Render.
+4. Setelah deploy, login dengan username ERYZZK dan password yang kamu atur.
+5. Semua pendaftaran publik otomatis menjadi MEMBER. Panel Developer memeriksa role dari server.
+6. Bagikan URL aplikasi hasil deploy kepada member, bukan password Developer.
+
+Kontak Developer: 087817942978
